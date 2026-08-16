@@ -1,0 +1,18 @@
+[
+  {
+    "tool_name": "create_replacement_order",
+    "description": "Creates a replacement order for a damaged or defective physical item.",
+    "risk_level": "medium",
+    "requires_human_approval": true,
+    "allowed_categories": ["refund", "warranty"],
+    "required_fields": ["order_id", "sku", "reason", "idempotency_key"]
+  },
+  {
+    "tool_name": "start_refund_review",
+    "description": "Starts a human-reviewed refund workflow. It does not immediately refund money.",
+    "risk_level": "medium",
+    "requires_human_approval": true,
+    "allowed_categories": ["refund", "billing"],
+    "required_fields": ["order_id", "reason", "amount", "idempotency_key"]
+  }
+]

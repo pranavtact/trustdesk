@@ -1,0 +1,16 @@
+fastapi>=0.95.0
+uvicorn[standard]>=0.22.0
+sqlalchemy>=2.0
+asyncpg>=0.27
+psycopg[binary]>=3.1
+databases>=0.5.0
+aiosqlite>=0.20.0
+alembic>=1.10
+pytest>=7.0
+python-dotenv>=1.0
+openai>=1.0.0
+pinecone-client>=1.0.0
+# LangGraph SDK is included as an external dependency; pin or install manually if available.
+# The package name `langgraph-client` is not published on PyPI. Remove or replace it
+# with your chosen LangGraph client library or a local SDK before running `pip install -r requirements.txt`.
+pydantic>=1.10

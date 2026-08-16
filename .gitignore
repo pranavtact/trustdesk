@@ -1,0 +1,14 @@
+__pycache__/
+.venv/
+.env
+*.pyc
+/.migrations
+/.pytest_cache
+venv/
+node_modules/
+trustdesk_seed.db
+*.sqlite
+*.sqlite3
+__pycache__/
+.DS_Store
+
